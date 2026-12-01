@@ -6174,4 +6174,34 @@ body > main .goalCard { margin-top: 0 !important; }
   body > header .logo { font-size: clamp(13px, 4vw, 16px) !important; max-width: calc(100vw - 155px) !important; letter-spacing: 0 !important; }
 }
 </style>
-
+<style id="sayko-spoon-fields-match-gram">
+/* Make spoon/gram synchronized fields match the regular gram quantity field. */
+#foodModal .spoonSyncField input {
+  width: 100% !important;
+  box-sizing: border-box !important;
+  min-height: 44px !important;
+  padding: 12px !important;
+  border-radius: 9px !important;
+  border: 1px solid var(--border) !important;
+  background: var(--bg) !important;
+  color: var(--text) !important;
+  outline: none !important;
+  font: inherit !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+}
+#foodModal .spoonSyncField input:focus {
+  border-color: #8f1018 !important;
+  box-shadow: 0 0 0 3px var(--red-glow) !important;
+}
+#foodModal .spoonSyncField label {
+  display: block !important;
+  color: var(--muted) !important;
+  font-size: 13px !important;
+  margin-bottom: 6px !important;
+}
+#foodModal .spoonSyncEquals {
+  color: var(--red) !important;
+  font-weight: 800 !important;
+}
+</style>
